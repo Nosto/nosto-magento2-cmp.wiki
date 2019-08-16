@@ -6,7 +6,7 @@ The Nosto Magento 2 extension requires at least PHP version 7.0.0. [Nosto's Mage
 
 The extension must be installed via [Composer](https://getcomposer.org/) like any other Magento 2 module.
 
-```composer require --no-update nosto/module-nostotagging-cmp:"@stable" && composer update --no-dev```
+```composer require --no-update nosto/module-nostotagging-cmp:"dev-master" && composer update --no-dev```
 
 After the packages are installed you still need to enable the module by running following commands inside Magento's installation base directory. 
 
