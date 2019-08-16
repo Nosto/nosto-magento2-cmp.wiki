@@ -9,6 +9,10 @@ Nosto allows you to deliver every customer a personalized shopping experience th
 
 [http://www.nosto.com](http://www.nosto.com/)
 
+# Getting started
+
+Please see [installation](https://github.com/Nosto/nosto-magento2-cmp/wiki/Installing)
+
 ## License
 
 Open Software License ("OSL") v3.0
