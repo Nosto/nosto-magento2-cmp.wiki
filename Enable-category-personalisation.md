@@ -7,12 +7,12 @@ Full page cache will be disabled automatically for all category pages.
 
 ## Check the tokens
 
-The APPS token should be present to enable the usage of category merchandising. If it missing please reconnect the account by navigating to Marketing -> Nosto -> Nosto Dashboard -> Settings and press on Reconnect. 
+The APPS token should be present to enable the usage of category merchandising. If it missing please reconnect the account by navigating to `Marketing -> Nosto -> Nosto Dashboard -> Settings` and press on Reconnect. 
 
 
 ## Enable category merchandising
 
-Navigate to Stores -> Settings -> Configuration -> Service -> Nosto Cmp  and select `Yes` in the dropdown
+Navigate to `Stores -> Settings -> Configuration -> Service -> Nosto Cmp`  and select `Yes` in the dropdown
 
 ![image](https://user-images.githubusercontent.com/44775916/67565086-3c5fa180-f72d-11e9-8df9-e1fcbed63ebb.png)
 
