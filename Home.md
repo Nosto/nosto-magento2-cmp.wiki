@@ -1,11 +1,9 @@
-# This is a work in progress
-This extension is currently in development phase and should not be used in production environments yet. If you are interested in trying out Nosto's category personalization and merchandizing features please reach out to Nosto's support.
+# Product is currently in private beta
+This extension is currently in beta phase and should not be installed standalone without participating in the private beta program. If you are interested in signing up for the private beta please contact our support at support@nosto.com
 
-# Category personalization and merchandizing for Magento 2
 
-Increase your conversion rate and average order value by delivering your customers personalized category pages.
-
-Nosto allows you to deliver every customer a personalized shopping experience through recommendations and personalized category pages based on their unique user behavior - increasing conversion, average order value and customer retention as a result.
+# Category Merchandising & Personalization
+Leverage the combination of Nosto AI and powerful merchandizing tools to dynamically sort the order of products on category pages. Promote important items or personalize the listing to increase relevance on a 1:1 or segment level.
 
 [http://www.nosto.com](http://www.nosto.com/)
 
