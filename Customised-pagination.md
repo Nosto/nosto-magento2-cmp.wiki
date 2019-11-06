@@ -1,5 +1,5 @@
 This module relies on Http parameters for handling pagination and sorting.
-In case your Magento installation has a customised catalog page, it is necessary to create a class which will be responsible for handling two parameters: page number and sorting order.
+In case your Magento installation has a customised catalog page or customised query parameter (we rely on `p` for page and `product_list_order` for sorting order), it is necessary to create a class which will be responsible for handling two parameters: page number and sorting order.
 
 ## Create module
 
