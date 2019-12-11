@@ -1,4 +1,4 @@
-After installing the module, there are a few more steps and checks to be done in order to release the beast.
+After installing the module, there are a few more steps and checks to be done in order to enable it.
 
 ## Warning
 
