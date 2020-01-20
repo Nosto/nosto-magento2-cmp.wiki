@@ -2,7 +2,7 @@
 This extension is currently in beta phase and should not be installed standalone without participating in the private beta program. If you are interested in signing up for the private beta please contact our support at support@nosto.com
 
 
-# Category Merchandising & Personalization
+# Category Merchandising
 Leverage the combination of Nosto AI and powerful merchandizing tools to dynamically sort the order of products on category pages. Promote important items or personalize the listing to increase relevance on a 1:1 or segment level.
 
 [http://www.nosto.com](http://www.nosto.com/)
