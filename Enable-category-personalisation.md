@@ -14,7 +14,7 @@ The APPS token should be present to enable the usage of category merchandising. 
 
 Navigate to `Stores -> Settings -> Configuration -> Service -> Nosto Category Merchandising`  and select `Yes` in the dropdown
 
-![image](https://user-images.githubusercontent.com/44775916/67565086-3c5fa180-f72d-11e9-8df9-e1fcbed63ebb.png)
+![image](https://user-images.githubusercontent.com/44775916/72807182-81796e00-3c5f-11ea-8895-9a5b97f3ce58.png)
 
 Clear the cache. After that the `Relevance` should appear in the category page.
 
