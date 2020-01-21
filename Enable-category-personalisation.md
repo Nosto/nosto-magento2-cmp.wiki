@@ -12,13 +12,14 @@ The APPS token should be present to enable the usage of category merchandising. 
 
 ## Enable category merchandising
 
-Navigate to `Stores -> Settings -> Configuration -> Service -> Nosto Cmp`  and select `Yes` in the dropdown
+Navigate to `Stores -> Settings -> Configuration -> Service -> Nosto Category Merchandising`  and select `Yes` in the dropdown
 
 ![image](https://user-images.githubusercontent.com/44775916/67565086-3c5fa180-f72d-11e9-8df9-e1fcbed63ebb.png)
 
-Clear the cache. After that the `Personalised for you` should appear in the category page.
+Clear the cache. After that the `Relevance` should appear in the category page.
 
-![image](https://user-images.githubusercontent.com/44775916/67561542-bd1a9f80-f725-11e9-9e1a-a3ecb07f2cbe.png)
+![image](https://user-images.githubusercontent.com/44775916/72806640-3f9bf800-3c5e-11ea-8e6a-7c1a58cea672.png)
+
 
 ## Translation
 
